@@ -1,4 +1,4 @@
-id_global=5270819 #var global contendo o RU para usar como ID
+id_global=0 #var global para usar como ID
 lista_funcionarios=[             #dicionario dentro da lista contendo os funcionarios para teste
     #{'id':5270819,'nome':'Vinicius Eduardo Dias da Silva',
     #'setor':'T.I','salario':10000.00},
